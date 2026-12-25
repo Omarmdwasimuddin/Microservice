@@ -15,7 +15,7 @@
 #### Class-12: [Redis, Cache and Caching Patterns](https://github.com/Omarmdwasimuddin/NestJS-Redis)
 #### Class-13: [Redis Caching in NestJS Microservices with Nx (Cache-Aside & Write-Through Patterns)](https://github.com/Omarmdwasimuddin/Redis-Cache-and-Caching-Patterns)
 #### Class-14: [Rate Limiting with Redis](https://github.com/Omarmdwasimuddin/NestJS-Rate-Limiting-with-Redis)
-#### Class-15: []()
+#### Class-15: [CQRS + Kafka: Event-Driven Product Service](https://github.com/Omarmdwasimuddin/NestJS-CQRS-Kafka)
 #### Class-16: []()
 #### Class-17: []()
 #### Class-18: []()
