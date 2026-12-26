@@ -17,7 +17,7 @@
 #### Class-14: [Rate Limiting with Redis](https://github.com/Omarmdwasimuddin/NestJS-Rate-Limiting-with-Redis)
 #### Class-15: [CQRS + Kafka: Event-Driven Product Service](https://github.com/Omarmdwasimuddin/NestJS-CQRS-Kafka)
 #### Class-16: [Build a Production-Ready API Gateway with Kong & Docker](https://github.com/Omarmdwasimuddin/-Build-a-Production-Ready-API-Gateway-with-Kong-Docker)
-#### Class-17: [HashiCorp Vault](https://github.com/Omarmdwasimuddin/Load-Balancing-with-Kong)
+#### Class-17: [HashiCorp Vault](https://github.com/Omarmdwasimuddin/HashiCorp-Vault)
 #### Class-18: []()
 #### Class-19: []()
 #### Class-20: []()
