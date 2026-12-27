@@ -18,7 +18,7 @@
 #### Class-15: [CQRS + Kafka: Event-Driven Product Service](https://github.com/Omarmdwasimuddin/NestJS-CQRS-Kafka)
 #### Class-16: [Build a Production-Ready API Gateway with Kong & Docker](https://github.com/Omarmdwasimuddin/-Build-a-Production-Ready-API-Gateway-with-Kong-Docker)
 #### Class-17: [HashiCorp Vault](https://github.com/Omarmdwasimuddin/HashiCorp-Vault)
-#### Class-18: []()
+#### Class-18: [Circuit Breaker (Resilience)](https://github.com/Omarmdwasimuddin/Circuit-Breakers-Resilience)
 #### Class-19: []()
 #### Class-20: []()
 
