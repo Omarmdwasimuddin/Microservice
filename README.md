@@ -21,8 +21,6 @@
 #### Class-18: [Circuit Breaker (Resilience)](https://github.com/Omarmdwasimuddin/Circuit-Breakers-Resilience)
 #### Class-19: [Prometheus & Grafana Setup](https://github.com/Omarmdwasimuddin/Prometheus-Grafana-Setup)
 #### Class-20: []()
-#### Class-21: []()
-#### Class-22: []()
 
 ##
 
